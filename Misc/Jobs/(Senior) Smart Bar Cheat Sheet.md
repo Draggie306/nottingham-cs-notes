@@ -310,6 +310,10 @@ If the user is getting "Access denied" with a message saying "Authentication wit
 
 ### Account
 
+#### Account suspended due to outstanding tuition fees
+When accounts are locked due to being a debtor
+
+
 #### The endpoint only accepts POST requests. Received a GET request.
 This is a classic Microsoft login issue when users use the back button/bookmark signin pages etc. when logging into University accounts. To fix this, ask the user to return to the page *before* signing in and any autocomplete/bookmarks/saved links to `login.microsoftonline.com`.
 
