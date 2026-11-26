@@ -310,8 +310,8 @@ If the user is getting "Access denied" with a message saying "Authentication wit
 
 ### Account
 
-#### Account suspended due to outstanding tuition fees
-When accounts are locked due to being a debtor
+#### Account locked due to outstanding tuition fees
+When accounts are locked due to being a debtor: this can be fixed by making the payment 
 
 
 #### The endpoint only accepts POST requests. Received a GET request.
