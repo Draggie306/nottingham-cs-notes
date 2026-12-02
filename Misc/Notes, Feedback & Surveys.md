@@ -634,6 +634,34 @@ Some lab tasks are outdated and the methods used have been replaced (spent a lon
 Further, I appreciate the labs are front loaded, but the amount of content to get through seems like a lot, especially when cross-checking with lecture notes and exploring the functionality and experimenting with the NLTK/other libraries. I have spent over 6 hours on Lab 1 to understand this and am not near completion of the numbered tasks yet, let alone completing the exercises.
 
 
+### SEM Survey for Human-AI Interaction
+
+Lecturers: Joel Fischer
+
+1) The learning activities and resources are well organised and structured
+- Agree
+
+2) The learning activities and resources are helping me to achieve the learning outcomes 
+- Agree
+
+3) The learning activities and resources have encouraged me to explore the topics further
+- Agree
+
+4) The learning activities and resources are easily accessible
+- Agree
+
+5) I know how and where to get help and support for this module when I need it
+- Agree
+
+6) The criteria for the assessments on this module are transparent and clearly explained — 
+- Agree
+
+7) The workload associated with this module is manageable
+- Neutral
+
+8) Please use the space below for any constructive comments about this module
+The module has great concepts and teaching that just makes sense. Lectures are done well, sometimes they can feel rushed but this is manageable. Lots of content, probably 60-70% of slides, about VUI-based systems whereas the coursework does not have any component of this. Appreciate that coursework is released early into the module/within October, so this allows people to plan it better alongside e.g. dissertations. There could be a little more guidance provided with coursework to start it/examples of good/great/outstanding prompts and responses. Labs extremely intense, and e.g. Lab 2 required me to write over 1,000 lines of code, over 6 hours of work, which could be compressed downwards, as I felt like labs 0-3 were necessary for the coursework, but this prevented me from starting on the coursework for a few weeks due to their length. Fairly difficult/too much pressure to ask questions in the labs with all lab helpers on one desk, it feels intimidating to go up and interrupt them to ask a question. Some people only come in to labs/lectures for the checkpoint, so not easy to discuss with other students on their ideas/learn more about the module. Could be a good idea to "split up" the coursework into more (optional?) deadlines/checkpoints, as 70% coursework for 20-credit module with 1 single hard deadline feels like it could introduce extra stress/risk if just one thing goes wrong through semester end scheduling. Good that coursework is due before Christmas break, so no stress over holiday time.
+
 # Miscellaneous Observations
 
 - Lecturer trying to help student with resource access, but no response via email for over a week, and in-person visit to the responsible person's office revealed nobody was there.
