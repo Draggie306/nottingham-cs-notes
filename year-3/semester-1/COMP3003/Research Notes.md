@@ -2,6 +2,7 @@
 
 ## Overview
 
+$\[z\in\{1,\ldots,K\}^{n}\]$
 
 
 ## AI model
