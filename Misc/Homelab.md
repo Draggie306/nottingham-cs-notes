@@ -68,6 +68,8 @@ $ cat /boot/firmware/cmdline.txt
 	- `docker ps`
 - Prune all unused images in the last 24 hours
 	- `docker image prune -a --filter "until=24h"`
+- Useful command to see memory-related container issues
+	- `sudo docker inspect CONTAINER --format 'OOMKilled={{.State.OOMKilled}} Restarts={{.RestartCount}} MemoryLimit={{.HostConfig.Memory}}'`
 
 Settings:
 - Located in `/etc/docker/daemon.json`

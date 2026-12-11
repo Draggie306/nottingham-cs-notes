@@ -50,3 +50,28 @@ Could be better to start with another game example e.g. the Mario paper; may be 
 
 
 - https://www.sciencedirect.com/science/article/abs/pii/S1053811902000502?via%3Dihub
+
+
+## Draft interim report
+
+Questions and comments 
+
+- at the moment, it still feels that there are 2 topics and they need to be better weaved together.
+- Intro: diffusion models, then suddenly physiological data.  the opening sentences do not talk about games and fnirs. why not speak about adaptive game experiences, as a hook that everything is a part of. 
+
+- **The content is here, but it needs to read: "what is it about".** Why are we talking about X Y Z -> should naturally flow into it.
+
+- The opening sections: look for a coherent story that isn't one thing or another.  Go back and think "what am I trying".
+- Define fNIRS as well.
+
+- Related work needs to have a "so what" - talk about what other people have done with adaptive experiences. What are the 3 main top things -> adaptive games, physiological data, and the methods for diffusion. Introduce all groundwork and design the dissertation will draw upon. Each topic has rules, frameworks, etc. It tries to do something: laying the groundwork for the dissertation to come, OR it identifies a gap. 
+	- 2.1 fNIRS; 2.2 adaptive games; 2.2.1 Physiological adaptive games
+- The 3 pillars that hold up the work: X Y and Z. Look at the intersections; Venn diagram. Say about fNIRS, then diffusion, then game experiences. then all 3 combined; a gap. Argue about there being a gap and/or question to answer. 
+- Other framing: **a funnel**. See picture.
+
+- Think about the output "so what": the contribution is not developing diffusion from scratch, it is about how to make good game
+
+- Aims and Objectives: should be before the related work. If presented after the related work it makes no sense as it is not contextual.
+- Make the "golden thread" hang together.
+
+
