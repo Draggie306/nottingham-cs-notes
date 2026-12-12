@@ -30,5 +30,5 @@ Additional lectures were also attended during this period.
 ## Misc Lectures
 
 - [Software Engineering Talk](SWEng%20Talk)
-- [Studying CS Effectively (Lecture 1)](Lecture%201)
+- [Studying CS Effectively (Lecture 1)](Studying%20CS%20Effectively%20Lecture%201)
 

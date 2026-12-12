@@ -7,6 +7,7 @@ Index file for the Computer Science course at the University of Nottingham, Year
 - [COMP3020 - Professional Ethics in Computing](/year-3/semester-1/COMP3020/)
 - [COMP3074 - Human-AI Interaction](/year-3/semester-1/COMP3074/)
 
+Out-of-school modules include:
 - [LANG2011 - Inter Facutly Italian 2A](/year-3/semester-1/LANG2011/)
 
 # Semester 2
@@ -18,7 +19,7 @@ Semester 2 modules have not been created yet, as they have not been taken.
 Go directly to:
 - [COMP3003 - Individual Dissertation](/year-3/semester-1/COMP3003/)
 
-> Despite being and all-year module, COMP3003 (Individual Dissertation) is canonically contained within the "Semester 1" category as this is when it started.
+> Despite being an all-year module, COMP3003 (Individual Dissertation) is canonically contained within the "Semester 1" category as this is when it started.
 
 # Extras
 ## Misc Lectures

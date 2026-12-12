@@ -7,7 +7,12 @@ These are more finished, cover multiple topics with much better explanations, ty
 
 ## Draft/Lecture Notes
 
+### Taught Lectures
+
+- [Taught Lecture 1 - Project Proposals](Taught%20Lecture%201%20-%20Project%20Proposals.md)
+- [Taught Lecture 2 - Interim Report Writing](Taught%20Lecture%202%20-%20Interim%20Report%20Writing.md)
 
 ## Resources
-- [Marking Rubric](dissertationMarkingRubric.pdf)
-- [Project Handbook](3rd%20Year%20Project%20Handbook.pdf)
+
+- [Dissertation Marking Rubric (PDF)](dissertationMarkingRubric.pdf)
+- [Third Year Project Handbook (PDF)](3rd%20Year%20Project%20Handbook.pdf)
